@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filesample.com - Parked</title>
+<!--    <script src="https://cdn.tailwindcss.com"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="text-center p-8 bg-white rounded-lg shadow-md">
+        <div class="mb-4 text-6xl text-blue-500">
+            <i class="fas fa-parking"></i> </div>
+        <h1 class="text-2xl md:text-3xl font-semibold text-gray-700 mb-4">
+            filesample.com is parked
+        </h1>
+        <p class="text-gray-600">
+            Contact:</p>
+	<p id="#email"></p>
+    </div>
+
+<script src="/a.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const config = {
+      encryptedCodes: [500000119, 500000104, 500000111, 500000105, 500000115, 500000064, 500000116, 500000114, 500000105, 500000111, 500000112, 500000046, 500000115, 500000101],
+      knownKey: 500000000,
+      startKey: 0,
+      maxKey: 525000000,
+      targetElementId: '#email',
+    };
+    s(config);
+  });
+</script>
+
+</body>
+</html>
